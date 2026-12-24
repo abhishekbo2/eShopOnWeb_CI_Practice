@@ -9,7 +9,7 @@ env:
   LOCATION: southindia
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 5892fd12-15bb-4799-a43f-4b56a97f462b
-  WEBAPP-NAME: eshoponweb-webapp-CI_Practice
+  WEBAPP-NAME: eshoponweb-webapp-ci-practice
 
 jobs:
   #Build, test and publish .net web project in repository
